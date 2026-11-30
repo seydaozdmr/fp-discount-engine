@@ -289,8 +289,9 @@ List<Installment> plan(BigDecimal principal, BigDecimal monthlyRate, BigDecimal 
 
 | Girdi | Beklenen |
 |---|---|
-| `1000, %1, 340` | 3 taksit, sonuncusu kalan tutar |
-| `taksit < faiz` | sonsuz döngü yerine Result.failure |
+| `1000, %1, 340` | 4 taksit (670.00 → 336.70 → 0.07 → 0); sonuncusu kalan 0.07 |
+| `1000, %1, 345` | 3 taksit; sonuncusu kalan tutar 329.92 |
+| `taksit ≤ faiz` | sonsuz döngü yerine Result.failure |
 | `çok küçük taksit` | TailCall ile StackOverflow yok |
 
 <details><summary>İpucu</summary>
