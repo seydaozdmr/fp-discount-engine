@@ -1,0 +1,27 @@
+src/main/java/com/example/exercises/QuantityParser.java
+  s_7d36bf442b09c9::t_bf90f4da97725f 1-9,11-16,22-25,27-31,33-34
+  h_bfbab9563a50d3 10,17-21,26,32
+src/test/java/com/example/exercises/QuantityParserTest.java
+  s_7d36bf442b09c9::t_7e56c5fa48e5c1 1-70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "23882db3d2d7565cd3fe06f407d3286909a93739",
+  "prompts": {},
+  "humans": {
+    "h_bfbab9563a50d3": {
+      "author": "tcseydaozdemir1 <ozdemir.seyda@atmosware.turkcell.com.tr>"
+    }
+  },
+  "sessions": {
+    "s_7d36bf442b09c9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "dbaa59c9-1f24-42a9-9931-d1202dabf027",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "tcseydaozdemir1 <ozdemir.seyda@atmosware.turkcell.com.tr>"
+    }
+  }
+}
