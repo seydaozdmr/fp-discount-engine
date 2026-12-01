@@ -1,0 +1,30 @@
+src/test/java/com/example/exercises/MemberRegistrationTest.java
+  s_7d36bf442b09c9::t_e5c81c38f61660 1-78
+src/main/java/com/example/exercises/MemberRegistration.java
+  s_7d36bf442b09c9::t_a3e5fac54646b8 56
+  s_7d36bf442b09c9::t_d69f86edd99933 1-17,22-26,28-33,47-52,58-59
+  h_bfbab9563a50d3 18-21,53-55,57
+  s_7d36bf442b09c9::t_a96e071d11f148 27
+  s_7d36bf442b09c9::t_65768b4d4356a5 34-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3d39e0d8531d3f48285855bc5e5885bb500679de",
+  "prompts": {},
+  "humans": {
+    "h_bfbab9563a50d3": {
+      "author": "tcseydaozdemir1 <ozdemir.seyda@atmosware.turkcell.com.tr>"
+    }
+  },
+  "sessions": {
+    "s_7d36bf442b09c9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "dbaa59c9-1f24-42a9-9931-d1202dabf027",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "tcseydaozdemir1 <ozdemir.seyda@atmosware.turkcell.com.tr>"
+    }
+  }
+}
