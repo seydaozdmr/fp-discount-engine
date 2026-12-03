@@ -381,6 +381,8 @@ Alan içinde Result.flatMap (sırayla, ilk hatada dur), alanlar arasında Valida
 
 </details>
 
+**Analiz:** 12 ve 13'ün kullandığı fpcore parçaları ve dikkat noktaları → [alistirma-12-13-analiz.md](alistirma-12-13-analiz.md)
+
 ### 14 CSV sipariş içe aktarma
 
 **Veri entegrasyonu · traverse** · Kavramlar: `traverse`, `sequence`, `Result` · Kitap: 8.3

@@ -51,7 +51,7 @@ public class MemberRegistration {
     //     Hata sırası alan sırasıyla aynı: e-posta, şifre, yaş.
     public static Validation<Member> register(String email, String password, String age) {
         return Validation.map3(
-                Validation.fromResult(validateEmail(email)),
+                Validation.fromResult(validateEmail(email),"e-mail hatalı"),
                 Validation.fromResult(validatePassword(password)),
                 Validation.fromResult(validateAge(age)),
                 Member::new);
