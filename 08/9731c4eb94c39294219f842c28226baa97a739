@@ -1,0 +1,34 @@
+src/main/java/com/example/exercises/MemberRegistration.java
+  h_bfbab9563a50d3 54
+src/test/java/com/example/exercises/CsvOrderImportTest.java
+  s_7d36bf442b09c9::t_448b7bfd1d3ef9 1-121
+docs/ALISTIRMALAR.md
+  s_7d36bf442b09c9::t_53cdf4395fc263 384-385
+docs/alistirma-12-13-analiz.md
+  s_7d36bf442b09c9::t_c7b484e960e537 1-175
+src/main/java/com/example/exercises/CsvOrderImport.java
+  h_bfbab9563a50d3 18-25,35-46,51-53,60-63
+  s_7d36bf442b09c9::t_c4c6c4857ec6e8 10,16,26-33,49,56-58
+  s_7d36bf442b09c9::t_09f9a4c3db21a2 1-9,11-15,17,34,47-48,50,54-55,59,64-65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "089731c4eb94c39294219f842c28226baa97a739",
+  "prompts": {},
+  "humans": {
+    "h_bfbab9563a50d3": {
+      "author": "tcseydaozdemir1 <ozdemir.seyda@atmosware.turkcell.com.tr>"
+    }
+  },
+  "sessions": {
+    "s_7d36bf442b09c9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "dbaa59c9-1f24-42a9-9931-d1202dabf027",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "tcseydaozdemir1 <ozdemir.seyda@atmosware.turkcell.com.tr>"
+    }
+  }
+}
