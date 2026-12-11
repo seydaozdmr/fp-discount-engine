@@ -1,0 +1,29 @@
+src/test/java/com/example/exercises/EnvConfigTest.java
+  s_7d36bf442b09c9::t_d2c0fed7f3949a 1-107
+src/main/java/com/example/exercises/EnvConfig.java
+  s_7d36bf442b09c9::t_43e91c48f4b4ff 23-26
+  s_7d36bf442b09c9::t_a39c6d0025aaac 14-21,29-32,40,49-51
+  s_7d36bf442b09c9::t_d35052f4d1954a 1-4,6-13,22,27-28,33,38-39,41,47-48,52,60
+  h_bfbab9563a50d3 5,34-37,42-46,53-59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "fbcfb451d42c1c09c90bd0bbd49667137372377a",
+  "prompts": {},
+  "humans": {
+    "h_bfbab9563a50d3": {
+      "author": "tcseydaozdemir1 <ozdemir.seyda@atmosware.turkcell.com.tr>"
+    }
+  },
+  "sessions": {
+    "s_7d36bf442b09c9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "dbaa59c9-1f24-42a9-9931-d1202dabf027",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "tcseydaozdemir1 <ozdemir.seyda@atmosware.turkcell.com.tr>"
+    }
+  }
+}
