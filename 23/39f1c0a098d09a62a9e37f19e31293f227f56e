@@ -1,0 +1,28 @@
+src/main/java/com/example/exercises/InvoiceNumbers.java
+  s_7d36bf442b09c9::t_9291d7c3fb9adf 1-19,21-25,29-33,36-41,49-50
+  s_7d36bf442b09c9::t_b052fae920b6fa 48
+  h_bfbab9563a50d3 20,26-28,34-35,42-47
+src/test/java/com/example/exercises/InvoiceNumbersTest.java
+  s_7d36bf442b09c9::t_43a79647f9fb84 1-93
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2339f1c0a098d09a62a9e37f19e31293f227f56e",
+  "prompts": {},
+  "humans": {
+    "h_bfbab9563a50d3": {
+      "author": "tcseydaozdemir1 <ozdemir.seyda@atmosware.turkcell.com.tr>"
+    }
+  },
+  "sessions": {
+    "s_7d36bf442b09c9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "dbaa59c9-1f24-42a9-9931-d1202dabf027",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "tcseydaozdemir1 <ozdemir.seyda@atmosware.turkcell.com.tr>"
+    }
+  }
+}
