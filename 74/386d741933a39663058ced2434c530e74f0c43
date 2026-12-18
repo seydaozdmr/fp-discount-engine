@@ -1,0 +1,28 @@
+src/main/java/com/example/exercises/LogScanner.java
+  s_7d36bf442b09c9::t_b6e46010e0729d 30
+  h_bfbab9563a50d3 19-27,33-35,41-47
+  s_7d36bf442b09c9::t_7872300e969438 1-18,28-29,31-32,36-40,48-49
+src/test/java/com/example/exercises/LogScannerTest.java
+  s_7d36bf442b09c9::t_8d9de6061cd48f 1-129
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "74386d741933a39663058ced2434c530e74f0c43",
+  "prompts": {},
+  "humans": {
+    "h_bfbab9563a50d3": {
+      "author": "tcseydaozdemir1 <ozdemir.seyda@atmosware.turkcell.com.tr>"
+    }
+  },
+  "sessions": {
+    "s_7d36bf442b09c9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "dbaa59c9-1f24-42a9-9931-d1202dabf027",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "tcseydaozdemir1 <ozdemir.seyda@atmosware.turkcell.com.tr>"
+    }
+  }
+}
