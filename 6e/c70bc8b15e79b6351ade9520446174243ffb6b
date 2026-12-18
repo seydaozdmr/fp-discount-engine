@@ -1,0 +1,27 @@
+src/main/java/com/example/exercises/Memoizer.java
+  s_7d36bf442b09c9::t_f6ae64bf4e8004 1-12,15-19,21-25,28-29
+  h_bfbab9563a50d3 13-14,20,26-27
+src/test/java/com/example/exercises/MemoizerTest.java
+  s_7d36bf442b09c9::t_eb576b90de5568 1-141
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6ec70bc8b15e79b6351ade9520446174243ffb6b",
+  "prompts": {},
+  "humans": {
+    "h_bfbab9563a50d3": {
+      "author": "tcseydaozdemir1 <ozdemir.seyda@atmosware.turkcell.com.tr>"
+    }
+  },
+  "sessions": {
+    "s_7d36bf442b09c9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "dbaa59c9-1f24-42a9-9931-d1202dabf027",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "tcseydaozdemir1 <ozdemir.seyda@atmosware.turkcell.com.tr>"
+    }
+  }
+}
