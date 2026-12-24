@@ -243,7 +243,7 @@ const EX = [
     scenario: "Kredi taksit planı ay ay üretilir: her ay faiz eklenir, taksit düşülür. 360 aylık konut kredisi de olabilir.",
     task: "Planı özyinelemeli yaz; sonra TailCall ile stack-safe hâle getir ve 100 000 adımla dene.",
     sig: "List<Installment> plan(BigDecimal principal, BigDecimal monthlyRate, BigDecimal payment)",
-    cases: [["1000, %1, 340", "3 taksit, sonuncusu kalan tutar"], ["taksit < faiz", "sonsuz döngü yerine Result.failure"], ["çok küçük taksit", "TailCall ile StackOverflow yok"]],
+    cases: [["1000, %1, 340", "4 taksit (670.00 → 336.70 → 0.07 → 0); sonuncusu kalan 0.07"], ["1000, %1, 345", "3 taksit; sonuncusu kalan tutar 329.92"], ["taksit ≤ faiz", "sonsuz döngü yerine Result.failure"], ["çok küçük taksit", "TailCall ile StackOverflow yok"]],
     hint: "Önce saf bir step(state) yaz, sonra go(acc, state) ile ret/sus kullan. Taksitin faizi karşılamadığı durumu döngüye girmeden yakala." },
 
   // ---------- Seviye 3
